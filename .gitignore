@@ -1,0 +1,5 @@
+best_nllb_lora/
+best_marian_ft/
+venv/
+best_custom_model.pt
+*.png
